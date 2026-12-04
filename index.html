@@ -471,7 +471,7 @@ footer{
 
   <div class="compteurs">
     <div class="compteur monte"><div class="val" data-cible="7">0</div><div class="lib">projets menés</div></div>
-    <div class="compteur monte"><div class="val" data-cible="121" data-suffixe="k">0</div><div class="lib">lignes de code</div></div>
+    <div class="compteur monte"><div class="val" data-cible="143" data-suffixe="k">0</div><div class="lib">lignes de code</div></div>
     <div class="compteur monte"><div class="val" data-cible="3" data-suffixe=" modules">0</div><div class="lib">Odoo développés</div></div>
     <div class="compteur monte"><div class="val" data-cible="10" data-prefixe="+ de ">0</div><div class="lib">technologies</div></div>
   </div>
@@ -530,9 +530,9 @@ footer{
           <span class="etiq perso">Projet personnel</span>
         </div>
         <h3>Mutuelle</h3>
-        <p class="role">Module Odoo 17 — gestion d'une mutuelle d'entreprise</p>
-        <p class="accroche-carte">La mécanique financière tourne toute seule.</p>
-        <div class="mini-faits"><div class="mini-fait"><b>4 400</b><span>lignes de code</span></div><div class="mini-fait"><b>12</b><span>modèles métier</span></div><div class="mini-fait"><b>5</b><span>rapports QWeb</span></div></div>
+        <p class="role">Module Odoo 17 — deux mutuelles d'entreprise, fonds séparés</p>
+        <p class="accroche-carte">L'argent ne traverse jamais la cloison.</p>
+        <div class="mini-faits"><div class="mini-fait"><b>27 200</b><span>lignes de code</span></div><div class="mini-fait"><b>38</b><span>modèles métier</span></div><div class="mini-fait"><b>102</b><span>tests automatisés</span></div></div>
         <div class="piles"><span class="pile">Odoo 17</span><span class="pile">Python</span><span class="pile">PostgreSQL</span><span class="pile">QWeb</span><span class="pile discret">+1</span></div>
         <span class="carte-aller">Voir le détail <span aria-hidden="true">→</span></span>
       </button>
@@ -886,84 +886,96 @@ footer{
           <div class="jeton or">🤝</div>
           <div>
             <h3>Mutuelle</h3>
-            <p class="role">Module Odoo 17 — gestion d'une mutuelle d'entreprise</p>
+            <p class="role">Module Odoo 17 — deux mutuelles d'entreprise, fonds séparés</p>
           </div>
           <span class="etiq perso">Projet personnel</span>
         </div>
       </div>
       <div class="projet-corps">
         <p>
-          Un module métier complet : adhérents et ayants droit, cotisations, prêts avec
-          échéanciers et remboursements, caisse et opérations, aides sociales.
+          Deux mutuelles coexistent dans une seule application — celle du personnel,
+          celle des cadres — avec des fonds qui ne se mélangent jamais. Adhérents et
+          ayants droit, cotisations, tontine à enchères, crédits avec avaliste,
+          prestations, sanctions, trésorerie et journal d'audit.
         </p>
         <div class="saillant">
-          <b>La mécanique financière tourne toute seule.</b> Deux tâches planifiées
-          appliquent chaque mois les déductions de prêt sur les cotisations et recalculent
-          les retards — sans intervention manuelle, sur des montants qui engagent la
-          trésorerie de la mutuelle.
+          <b>L'argent ne traverse jamais la cloison.</b> Chaque caisse porte la nature
+          du fonds qu'elle détient : les cotisations financent les prestations, les parts
+          de tontine financent les lots. Une écriture qui franchirait la frontière est
+          refusée — sur des données réelles, les lots étaient jusque-là servis avec
+          l'argent des secours sans que le solde le signale.
         </div>
         <p>
-          Cinq rapports imprimables couvrent le journal de caisse, les états par période,
-          les cotisations et les prêts. La traçabilité passe par l'héritage de
-          <code>mail.thread</code> : chaque opération laisse une trace horodatée.
+          Trois mécanismes valent d'être cités, parce qu'ils ont chacun corrigé une
+          perte d'argent mesurée. Le <b>rapprochement des retenues sur salaire</b>
+          confronte ce que l'employeur a prélevé à ce qu'il a reversé, et nomme le mois
+          où l'écart commence. Le <b>solde de départ</b> compense l'épargne du partant
+          avant de réclamer son crédit à l'avaliste : sur un cas réel, la créance
+          réclamée est passée de 254 400 F à 4 400 F. Le <b>pointage mensuel</b> part de
+          la liste des membres et non des appels de cotisation, pour qu'un effectif de
+          plusieurs milliers se valide en cochant des noms.
+        </p>
+        <p>
+          La séparation des tâches est inscrite dans le code : personne ne valide son
+          propre dossier, ni ne décide de la sanction qu'il constate. Dix groupes de
+          droits, un journal d'audit inaltérable, et chaque opération laisse une trace
+          horodatée par l'héritage de <code>mail.thread</code>.
         </p>
         <div class="faits">
-          <div class="fait"><div class="n">4 400</div><div class="q">lignes de code</div></div>
-          <div class="fait"><div class="n">12</div><div class="q">modèles métier</div></div>
-          <div class="fait"><div class="n">5</div><div class="q">rapports QWeb</div></div>
-          <div class="fait"><div class="n">30</div><div class="q">contraintes &amp; calculs</div></div>
+          <div class="fait"><div class="n">27 200</div><div class="q">lignes de code</div></div>
+          <div class="fait"><div class="n">38</div><div class="q">modèles métier</div></div>
+          <div class="fait"><div class="n">102</div><div class="q">tests automatisés</div></div>
+          <div class="fait"><div class="n">80</div><div class="q">contraintes &amp; calculs</div></div>
         </div>
         <div class="piles">
           <span class="pile">Odoo 17</span><span class="pile">Python</span>
-          <span class="pile">PostgreSQL</span><span class="pile">QWeb</span>
-          <span class="pile">XML</span>
+          <span class="pile">PostgreSQL</span><span class="pile">OWL</span>
+          <span class="pile">QWeb</span><span class="pile">SCSS</span>
         </div>
       </div>
 
       <div class="schema">
-        <svg viewBox="0 0 660 148" role="img" aria-label="Cycle d'un prêt de mutuelle : demande, validation, décaissement, déduction mensuelle, solde">
+        <svg viewBox="0 0 660 196" role="img" aria-label="Cloisonnement des fonds : les cotisations financent les prestations, les parts de tontine financent les lots, et les deux mutuelles ne se mélangent jamais">
           <defs>
             <linearGradient id="og" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0" stop-color="#F2A33C"/><stop offset="1" stop-color="#00695C"/>
             </linearGradient>
           </defs>
-          <text x="10" y="20" font-size="11" font-weight="700" fill="#7d918c" font-family="monospace">CYCLE D'UN PRÊT</text>
+          <text x="10" y="18" font-size="11" font-weight="700" fill="#7d918c" font-family="monospace">CLOISONNEMENT DES FONDS</text>
 
-          <circle cx="58" cy="66" r="25" fill="none" stroke="#F2A33C" stroke-width="1.5"/>
-          <text x="58" y="70" text-anchor="middle" font-size="17">📝</text>
-          <text x="58" y="110" text-anchor="middle" font-size="10" font-weight="600" fill="#5a6f6a">Demande</text>
-          <text x="58" y="124" text-anchor="middle" font-size="9" fill="#9ab3ac">montant, durée</text>
+          <!-- Mutuelle du personnel -->
+          <text x="14" y="42" font-size="10" font-weight="700" fill="#5a6f6a">MUTUELLE DU PERSONNEL</text>
+          <rect x="14" y="52" width="268" height="54" rx="9" fill="none" stroke="#F2A33C" stroke-width="1.5"/>
+          <text x="28" y="72" font-size="10" fill="#5a6f6a">Fonds des cotisations</text>
+          <text x="28" y="90" font-size="9" fill="#9ab3ac">2 000 F / mois · retenue sur salaire</text>
+          <path d="M160 106 v22" stroke="#F2A33C" stroke-width="1.5" fill="none"/>
+          <path d="M155 122 l5 8 5 -8 z" fill="#F2A33C"/>
+          <text x="172" y="130" font-size="9.5" font-weight="600" fill="#c07d15">prestations, aides</text>
 
-          <path d="M88 66 h44" stroke="url(#og)" stroke-width="2" fill="none"/><path d="M126 61 l8 5 -8 5 z" fill="#00695C"/>
+          <!-- Mutuelle des cadres -->
+          <text x="330" y="42" font-size="10" font-weight="700" fill="#5a6f6a">MUTUELLE DES CADRES</text>
+          <rect x="330" y="52" width="136" height="54" rx="9" fill="none" stroke="#00695C" stroke-width="1.5"/>
+          <text x="342" y="72" font-size="10" fill="#5a6f6a">Fonds des rations</text>
+          <text x="342" y="90" font-size="9" fill="#9ab3ac">10 000 F / mois</text>
+          <path d="M398 106 v22" stroke="#00695C" stroke-width="1.5" fill="none"/>
+          <path d="M393 122 l5 8 5 -8 z" fill="#00695C"/>
+          <text x="326" y="146" font-size="9.5" font-weight="600" fill="#00695C">prestations des cadres</text>
 
-          <circle cx="164" cy="66" r="25" fill="none" stroke="#F2A33C" stroke-width="1.5"/>
-          <text x="164" y="70" text-anchor="middle" font-size="17">✓</text>
-          <text x="164" y="110" text-anchor="middle" font-size="10" font-weight="600" fill="#5a6f6a">Validation</text>
-          <text x="164" y="124" text-anchor="middle" font-size="9" fill="#9ab3ac">comptable, président</text>
+          <rect x="510" y="52" width="136" height="54" rx="9" fill="#00695C"/>
+          <text x="524" y="72" font-size="10" fill="#fff">Fonds de tontine</text>
+          <text x="524" y="90" font-size="9" fill="#b7ded7">50 000 F par part</text>
+          <path d="M578 106 v22" stroke="#00695C" stroke-width="1.5" fill="none"/>
+          <path d="M573 122 l5 8 5 -8 z" fill="#00695C"/>
+          <text x="543" y="146" font-size="9.5" font-weight="700" fill="#00695C">lots adjugés</text>
 
-          <path d="M194 66 h44" stroke="url(#og)" stroke-width="2" fill="none"/><path d="M232 61 l8 5 -8 5 z" fill="#00695C"/>
+          <!-- La frontiere -->
+          <path d="M306 36 v126" stroke="#9ab3ac" stroke-width="1.2" stroke-dasharray="5 4" fill="none"/>
 
-          <circle cx="270" cy="66" r="25" fill="none" stroke="#00695C" stroke-width="1.5"/>
-          <text x="270" y="70" text-anchor="middle" font-size="17">💸</text>
-          <text x="270" y="110" text-anchor="middle" font-size="10" font-weight="600" fill="#5a6f6a">Décaissement</text>
-          <text x="270" y="124" text-anchor="middle" font-size="9" fill="#9ab3ac">sortie de caisse</text>
+          <!-- Ce qui est refuse -->
+          <circle cx="488" cy="79" r="8" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+          <path d="M484.5 75.5 l7 7 M491.5 75.5 l-7 7" stroke="#c0392b" stroke-width="1.5"/>
 
-          <path d="M300 66 h44" stroke="url(#og)" stroke-width="2" fill="none"/><path d="M338 61 l8 5 -8 5 z" fill="#00695C"/>
-
-          <circle cx="376" cy="66" r="25" fill="#00695C"/>
-          <text x="376" y="71" text-anchor="middle" font-size="16" fill="#fff">⏱</text>
-          <text x="376" y="110" text-anchor="middle" font-size="10" font-weight="700" fill="#00695C">Déduction</text>
-          <text x="376" y="124" text-anchor="middle" font-size="9" fill="#9ab3ac">automatique, mensuelle</text>
-
-          <path d="M406 66 h44" stroke="url(#og)" stroke-width="2" fill="none"/><path d="M444 61 l8 5 -8 5 z" fill="#00695C"/>
-
-          <circle cx="482" cy="66" r="25" fill="none" stroke="#00695C" stroke-width="1.5"/>
-          <text x="482" y="70" text-anchor="middle" font-size="17">🏁</text>
-          <text x="482" y="110" text-anchor="middle" font-size="10" font-weight="600" fill="#5a6f6a">Solde</text>
-
-          <path d="M376 34 v-12 h150 v44 h-20" stroke="#F2A33C" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
-          <text x="600" y="30" text-anchor="middle" font-size="9" fill="#c07d15">tâche planifiée</text>
-          <text x="600" y="43" text-anchor="middle" font-size="9" fill="#9ab3ac">recalcul des retards</text>
+          <text x="14" y="182" font-size="9" fill="#9ab3ac">Une écriture qui franchit une cloison est refusée : un lot ne peut pas être servi avec l'argent des secours.</text>
         </svg>
       </div>
       <div class="projet-corps" style="padding-top:0">
