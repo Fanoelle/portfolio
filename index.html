@@ -470,8 +470,8 @@ footer{
 <div class="zone">
 
   <div class="compteurs">
-    <div class="compteur monte"><div class="val" data-cible="7">0</div><div class="lib">projets menés</div></div>
-    <div class="compteur monte"><div class="val" data-cible="143" data-suffixe="k">0</div><div class="lib">lignes de code</div></div>
+    <div class="compteur monte"><div class="val" data-cible="9">0</div><div class="lib">projets menés</div></div>
+    <div class="compteur monte"><div class="val" data-cible="167" data-suffixe="k">0</div><div class="lib">lignes de code</div></div>
     <div class="compteur monte"><div class="val" data-cible="3" data-suffixe=" modules">0</div><div class="lib">Odoo développés</div></div>
     <div class="compteur monte"><div class="val" data-cible="10" data-prefixe="+ de ">0</div><div class="lib">technologies</div></div>
   </div>
@@ -481,9 +481,22 @@ footer{
     <div class="titre-sec monte">
       <h2>Réalisations</h2><span class="filet"></span>
     </div>
-    <p class="chapeau monte">Sept projets, du terrain au code.</p>
+    <p class="chapeau monte">Neuf projets, du terrain au code.</p>
 
     <div class="grille-projets">
+      <button class="carte-projet monte" type="button" data-projet="mboa-express"
+              aria-expanded="false" aria-controls="detail-mboa-express">
+        <div class="carte-tete">
+          <div class="jeton or">📦</div>
+          <span class="etiq perso">Projet personnel</span>
+        </div>
+        <h3>Mboa Express</h3>
+        <p class="role">Livraison de colis à la demande, au Cameroun</p>
+        <p class="accroche-carte">Sans le code du destinataire, pas de livraison.</p>
+        <div class="mini-faits"><div class="mini-fait"><b>22 300</b><span>lignes de code</span></div><div class="mini-fait"><b>226</b><span>tests automatisés</span></div><div class="mini-fait"><b>53</b><span>routes API</span></div></div>
+        <div class="piles"><span class="pile">Flutter</span><span class="pile">NestJS</span><span class="pile">PostgreSQL 16</span><span class="pile">PostGIS</span><span class="pile discret">+5</span></div>
+        <span class="carte-aller">Voir le détail <span aria-hidden="true">→</span></span>
+      </button>
       <button class="carte-projet monte" type="button" data-projet="skillbridge-cmr"
               aria-expanded="false" aria-controls="detail-skillbridge-cmr">
         <div class="carte-tete">
@@ -575,8 +588,121 @@ footer{
         <div class="piles"><span class="pile">Django</span><span class="pile">Django REST</span><span class="pile">React</span><span class="pile">Next.js</span><span class="pile discret">+1</span></div>
         <span class="carte-aller">Voir le détail <span aria-hidden="true">→</span></span>
       </button>
+      <button class="carte-projet monte" type="button" data-projet="palier"
+              aria-expanded="false" aria-controls="detail-palier">
+        <div class="carte-tete">
+          <div class="jeton corail">🛎️</div>
+          <span class="etiq perso">Projet personnel</span>
+        </div>
+        <h3>Palier</h3>
+        <p class="role">Rendez-vous et accueil des visiteurs en entreprise</p>
+        <p class="accroche-carte">L'accueil sait qui est attendu, sans appeler.</p>
+        <div class="mini-faits"><div class="mini-fait"><b>1 200</b><span>lignes de code</span></div><div class="mini-fait"><b>3</b><span>dépendances</span></div><div class="mini-fait"><b>2</b><span>rôles</span></div></div>
+        <div class="piles"><span class="pile">Node.js</span><span class="pile">Express 5</span><span class="pile">SQLite</span><span class="pile">EJS</span><span class="pile discret">+2</span></div>
+        <span class="carte-aller">Voir le détail <span aria-hidden="true">→</span></span>
+      </button>
     </div>
 
+    <div class="detail-projet" id="detail-mboa-express" hidden>
+    <!-- Mboa Express -->
+    <article class="projet">
+      <div class="projet-tete">
+        <div class="rang">
+          <div class="jeton or">📦</div>
+          <div>
+            <h3>Mboa Express</h3>
+            <p class="role">Livraison de colis à la demande, au Cameroun</p>
+          </div>
+          <span class="etiq perso">Projet personnel</span>
+        </div>
+      </div>
+      <div class="projet-corps">
+        <p>
+          Une personne ou une boutique publie une course, l'application calcule le prix,
+          un chauffeur proche l'accepte et livre le colis. Une seule application, deux
+          modes — client et chauffeur — et un back-office web pour les dossiers, les
+          litiges et les tarifs.
+        </p>
+        <div class="saillant">
+          <b>Sans le code du destinataire, pas de livraison.</b> L'expéditeur reçoit un code
+          à quatre chiffres que l'API ne montre jamais au chauffeur : il doit le demander à
+          la remise du colis. Les étapes d'une course sont vérifiées par un déclencheur
+          PostgreSQL — même une erreur dans l'API ne peut pas faire passer une course de
+          « publiée » à « livrée ».
+        </div>
+        <p>
+          Le prix suit la route réelle, pas le vol d'oiseau : un serveur OSRM calcule les
+          itinéraires sur la carte OpenStreetMap du pays, avec un profil propre aux motos,
+          qui passent par les pistes et les ruelles. Le chauffeur est guidé à la voix, en
+          français, et l'expéditeur suit son approche en direct.
+        </p>
+        <p>
+          Le réseau coupe, l'application l'absorbe : les positions GPS attendent sur le
+          téléphone, et une action renvoyée après une coupure n'a jamais d'effet en double.
+          La course se paie en espèces ; le chauffeur reverse ensuite sa commission, par un
+          parcours Mobile Money prêt à être relié à un compte marchand.
+        </p>
+        <div class="faits">
+          <div class="fait"><div class="n">22 300</div><div class="q">lignes de code</div></div>
+          <div class="fait"><div class="n">226</div><div class="q">tests automatisés</div></div>
+          <div class="fait"><div class="n">53</div><div class="q">routes API</div></div>
+          <div class="fait"><div class="n">2</div><div class="q">profils de routage</div></div>
+        </div>
+        <div class="piles">
+          <span class="pile">Flutter</span>
+          <span class="pile">NestJS</span>
+          <span class="pile">PostgreSQL 16</span>
+          <span class="pile">PostGIS</span>
+          <span class="pile">TypeScript</span>
+          <span class="pile">Socket.IO</span>
+          <span class="pile">OSRM</span>
+          <span class="pile">OpenStreetMap</span>
+          <span class="pile">Docker</span>
+        </div>
+      </div>
+
+      <div class="schema">
+        <svg viewBox="0 0 660 146" role="img" aria-label="Cycle d'une course : publiée, acceptée, chauffeur sur place, en livraison, puis livrée contre un code à quatre chiffres. Cinq codes erronés ouvrent un litige.">
+          <text x="330" y="18" text-anchor="middle" font-size="11" fill="#7d918c">Le cycle d'une course, vérifié par la base</text>
+          <rect x="6" y="34" width="116" height="54" rx="13" fill="none" stroke="#1F4FB8" stroke-width="1.5"/>
+          <text x="64" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#4f7be0" font-family="monospace">PUBLIÉE</text>
+          <text x="64" y="74" text-anchor="middle" font-size="9.5" fill="#7d918c">prix figé</text>
+          <path d="M126 56 l8 5 -8 5 z" fill="#F08C1A"/>
+          <rect x="138" y="34" width="116" height="54" rx="13" fill="none" stroke="#1F4FB8" stroke-width="1.5"/>
+          <text x="196" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#4f7be0" font-family="monospace">ACCEPTÉE</text>
+          <text x="196" y="74" text-anchor="middle" font-size="9.5" fill="#7d918c">premier arrivé</text>
+          <path d="M258 56 l8 5 -8 5 z" fill="#F08C1A"/>
+          <rect x="270" y="34" width="116" height="54" rx="13" fill="none" stroke="#1F4FB8" stroke-width="1.5"/>
+          <text x="328" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#4f7be0" font-family="monospace">SUR PLACE</text>
+          <text x="328" y="74" text-anchor="middle" font-size="9.5" fill="#7d918c">photo du colis</text>
+          <path d="M390 56 l8 5 -8 5 z" fill="#F08C1A"/>
+          <rect x="402" y="34" width="116" height="54" rx="13" fill="none" stroke="#1F4FB8" stroke-width="1.5"/>
+          <text x="460" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#4f7be0" font-family="monospace">EN LIVRAISON</text>
+          <text x="460" y="74" text-anchor="middle" font-size="9.5" fill="#7d918c">guidage vocal</text>
+          <path d="M522 56 l8 5 -8 5 z" fill="#F08C1A"/>
+          <rect x="534" y="34" width="116" height="54" rx="13" fill="#1F4FB8" stroke="#1F4FB8" stroke-width="1.5"/>
+          <text x="592" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="monospace">LIVRÉE</text>
+          <text x="592" y="74" text-anchor="middle" font-size="9.5" fill="#dbe5fb">code à 4 chiffres</text>
+          <path d="M460 90 v18" stroke="#F08C1A" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+          <path d="M455 104 l5 8 5 -8 z" fill="#F08C1A"/>
+          <text x="460" y="130" text-anchor="middle" font-size="10" fill="#c07d15">5 codes erronés : litige, tranché par l'administration</text>
+        </svg>
+      </div>
+
+      <div class="galerie">
+        <figure class="vue"><img src="captures/mboa/accueil.jpg" alt="Accueil : carte, bouton « Envoyer un colis » et course en cours" loading="lazy"><figcaption>Accueil</figcaption></figure>
+        <figure class="vue"><img src="captures/mboa/envoi.jpg" alt="Nouvel envoi : nature et taille du colis, prix affiché avant de commander" loading="lazy"><figcaption>Nouvel envoi et prix</figcaption></figure>
+        <figure class="vue"><img src="captures/mboa/suivi.jpg" alt="Suivi en direct : trajet du chauffeur, heure d'arrivée estimée et code de livraison" loading="lazy"><figcaption>Suivi en direct</figcaption></figure>
+        <figure class="vue"><img src="captures/mboa/courses.jpg" alt="Mode chauffeur : courses disponibles à proximité, avec le gain et la distance" loading="lazy"><figcaption>Courses proches</figcaption></figure>
+        <figure class="vue"><img src="captures/mboa/guidage.jpg" alt="Guidage du chauffeur : prochaine manœuvre, trajet restant et heure d'arrivée" loading="lazy"><figcaption>Guidage vocal</figcaption></figure>
+      </div>
+
+      <div class="projet-corps" style="padding-top:0">
+        <a class="aller" href="https://github.com/Fanoelle/Mboa_Express">Voir le code sur GitHub →</a>
+      </div>
+          <button class="fermer-detail" type="button">Fermer</button>
+    </article>
+    </div>
     <div class="detail-projet" id="detail-skillbridge-cmr" hidden>
     <!-- SkillBridge.Cmr -->
     <article class="projet">
@@ -1134,6 +1260,65 @@ footer{
       </div>
       <div class="projet-corps" style="padding-top:0">
         <a class="aller" href="https://github.com/Fanoelle/lingua-platform">Voir le code sur GitHub →</a>
+      </div>
+          <button class="fermer-detail" type="button">Fermer</button>
+    </article>
+    </div>
+    <div class="detail-projet" id="detail-palier" hidden>
+    <!-- Palier -->
+    <article class="projet">
+      <div class="projet-tete">
+        <div class="rang">
+          <div class="jeton corail">🛎️</div>
+          <div>
+            <h3>Palier</h3>
+            <p class="role">Rendez-vous et accueil des visiteurs en entreprise</p>
+          </div>
+          <span class="etiq perso">Projet personnel</span>
+        </div>
+      </div>
+      <div class="projet-corps">
+        <p>
+          À l'accueil d'une entreprise, un visiteur se présente : est-il attendu, par qui,
+          dans quel bureau ? Les employés saisissent leurs rendez-vous, l'accueil les voit
+          tous et valide les arrivées depuis un téléphone.
+        </p>
+        <div class="saillant">
+          <b>L'accueil sait qui est attendu, sans appeler.</b> Un rendez-vous ajouté par un
+          employé apparaît aussitôt à l'accueil ; une arrivée validée s'affiche aussitôt
+          chez l'employé. Une journée peut être bloquée, et l'accueil est alors averti avant
+          de faire monter un visiteur sans rendez-vous.
+        </div>
+        <p>
+          Un petit outil, volontairement : trois dépendances, une base SQLite, des pages
+          rendues par le serveur. Il se déploie en une commande sur un serveur
+          modeste, avec un certificat HTTPS obtenu et renouvelé automatiquement.
+        </p>
+        <div class="faits">
+          <div class="fait"><div class="n">1 200</div><div class="q">lignes de code</div></div>
+          <div class="fait"><div class="n">3</div><div class="q">dépendances</div></div>
+          <div class="fait"><div class="n">2</div><div class="q">rôles</div></div>
+          <div class="fait"><div class="n">6</div><div class="q">tests automatisés</div></div>
+        </div>
+        <div class="piles">
+          <span class="pile">Node.js</span>
+          <span class="pile">Express 5</span>
+          <span class="pile">SQLite</span>
+          <span class="pile">EJS</span>
+          <span class="pile">Docker</span>
+          <span class="pile">Caddy</span>
+        </div>
+      </div>
+
+      <div class="galerie">
+        <figure class="vue"><img src="captures/palier/accueil.png" alt="Écran de l'accueil : visiteurs attendus, bureau de chaque employé et bouton Valider" loading="lazy"><figcaption>Visiteurs du jour</figcaption></figure>
+        <figure class="vue"><img src="captures/palier/rendez-vous.png" alt="Écran d'un employé : sa semaine et ses rendez-vous du jour" loading="lazy"><figcaption>Mes rendez-vous</figcaption></figure>
+        <figure class="vue"><img src="captures/palier/sans-rdv.png" alt="Enregistrement d'un visiteur sans rendez-vous" loading="lazy"><figcaption>Visite sans rendez-vous</figcaption></figure>
+        <figure class="vue"><img src="captures/palier/inscription.png" alt="Création d'un compte avec le code de l'entreprise" loading="lazy"><figcaption>Création de compte</figcaption></figure>
+      </div>
+
+      <div class="projet-corps" style="padding-top:0">
+        <span class="mention">Démonstration sur demande</span>
       </div>
           <button class="fermer-detail" type="button">Fermer</button>
     </article>
